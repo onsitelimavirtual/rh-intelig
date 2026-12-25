@@ -1,5 +1,5 @@
-// RHIntelig V2.8.0 — cache offline. Atualize a versão do cache a cada publicação.
-const CACHE = 'rhintelig-v2.8.0';
+// RHIntelig V2.9.0 — cache offline. Atualize a versão do cache a cada publicação.
+const CACHE = 'rhintelig-v2.9.0';
 const ASSETS = ['./', './index.html', './manifest.webmanifest', './icon-192.png', './icon-512.png', './rhintelig-logo.png'];
 self.addEventListener('install', event => {
   event.waitUntil(caches.open(CACHE).then(cache => cache.addAll(ASSETS)).then(() => self.skipWaiting()));
